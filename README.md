@@ -5,7 +5,7 @@
 <h1 align="center">ShotStocker</h1>
 
 <p align="center">
-  <strong>The same screenshot area, every time.</strong>
+  <strong>The missing piece of the built-in screenshot tool.</strong>
 </p>
 
 <p align="center">
@@ -13,8 +13,13 @@
 </p>
 
 <p align="center">
+  <a href="https://shotstocker.eggletric.com/"><strong>Website</strong></a> ·
   <a href="../../releases/latest"><strong>Download latest</strong></a> ·
   <a href="README_ja.md">日本語</a>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-en.png" alt="The ShotStocker panel in the menu bar, with a preset's area previewed on screen" width="800">
 </p>
 
 ---
@@ -44,7 +49,7 @@ Updates are checked automatically and only installed when you choose.
 ## Pricing
 
 - **Free**: up to 2 presets. No account, no time limit.
-- **License**: unlimited presets. One-time purchase ($4 / ¥500), and one key works on up to 2 Macs. You can buy a license from inside the app.
+- **License**: unlimited presets. One-time purchase ($4 / ¥500), and one key works on up to 2 Macs. You can buy a license from inside the app or on the [website](https://shotstocker.eggletric.com/).
 
 ## This repository
 
@@ -61,8 +66,11 @@ GitHub automatically attaches "Source code" archives to every release. Those arc
 
 ## Support &amp; feedback
 
-Bug reports, feature requests and licensing questions: **support@eggletric.com**
+Bug reports, feature requests and licensing questions: use the [contact form](https://shotstocker.eggletric.com/support/).
 
 ## Links
 
+- **Website**: <https://shotstocker.eggletric.com/>
+- **Terms of Use**: <https://shotstocker.eggletric.com/terms/>
+- **Privacy Policy**: <https://shotstocker.eggletric.com/privacy/>
 - **Made by Eggletric**: <https://eggletric.com/>

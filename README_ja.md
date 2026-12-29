@@ -5,7 +5,7 @@
 <h1 align="center">ShotStocker</h1>
 
 <p align="center">
-  <strong>いつも同じ範囲を、すぐに撮る。</strong>
+  <strong>純正スクリーンショットに足りなかったラストピース</strong>
 </p>
 
 <p align="center">
@@ -13,8 +13,13 @@
 </p>
 
 <p align="center">
+  <a href="https://shotstocker.eggletric.com/ja/"><strong>公式サイト</strong></a> ·
   <a href="../../releases/latest"><strong>最新版をダウンロード</strong></a> ·
   <a href="README.md">English</a>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-ja.png" alt="メニューバーに表示された ShotStocker のパネルと、画面上にプレビューされたプリセットの範囲" width="800">
 </p>
 
 ---
@@ -44,7 +49,7 @@ macOS 13 以降、Apple silicon 搭載の Mac が必要です。アプリは App
 ## 価格
 
 - **無料版**: プリセット2個まで。アカウント登録も期限もありません。
-- **ライセンス**: プリセット無制限。買い切り（500円 / 4ドル）で、1つのキーを2台の Mac まで使えます。アプリの中から購入できます。
+- **ライセンス**: プリセット無制限。買い切り（500円 / 4ドル）で、1つのキーを2台の Mac まで使えます。アプリの中、または[公式サイト](https://shotstocker.eggletric.com/ja/)から購入できます。
 
 ## このリポジトリについて
 
@@ -61,8 +66,12 @@ GitHub はすべてのリリースに「Source code」を自動で添付しま�
 
 ## お問い合わせ
 
-不具合の報告、要望、ライセンスに関する質問: **support@eggletric.com**
+不具合の報告、要望、ライセンスに関する質問は、[お問い合わせフォーム](https://shotstocker.eggletric.com/ja/support/)からお送りください。
 
 ## リンク
 
+- **公式サイト**: <https://shotstocker.eggletric.com/ja/>
+- **利用規約**: <https://shotstocker.eggletric.com/ja/terms/>
+- **プライバシーポリシー**: <https://shotstocker.eggletric.com/ja/privacy/>
+- **特定商取引法に基づく表記**: <https://shotstocker.eggletric.com/ja/tokushoho/>
 - **開発元 Eggletric**: <https://eggletric.com/>
