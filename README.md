@@ -48,8 +48,8 @@ Updates are checked automatically and only installed when you choose.
 
 ## Pricing
 
-- **Free**: up to 2 presets. No account, no time limit.
-- **License**: unlimited presets. One-time purchase ($4 / ¥500), and one key works on up to 2 Macs. You can buy a license from inside the app or on the [website](https://shotstocker.eggletric.com/).
+- **Free**: you can use up to 2 presets. There is no account and no time limit.
+- **License**: you can use as many presets as you like. It is a one-time purchase ($4 / ¥500), and one key works on up to 2 Macs. You can buy a license from inside the app or on the [website](https://shotstocker.eggletric.com/).
 
 ## This repository
 
