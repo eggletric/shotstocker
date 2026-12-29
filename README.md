@@ -1,18 +1,68 @@
-# ShotStocker
+<p align="center">
+  <img src="assets/icon.png" alt="ShotStocker" width="128">
+</p>
 
-A small menu bar app for macOS that saves the size, position and mode of the built-in screenshot tool (⌘⇧5) as presets, and restores them with one click.
+<h1 align="center">ShotStocker</h1>
 
-macOS 標準のスクリーンショット（⌘⇧5）の範囲・位置・方式をプリセットとして保存し、ワンクリックで呼び出せるメニューバーアプリです。
+<p align="center">
+  <strong>The same screenshot area, every time.</strong>
+</p>
 
-## Download / ダウンロード
+<p align="center">
+  Presets for the built-in macOS screenshot tool (⌘⇧5), in your menu bar.
+</p>
 
-Get the latest version from [Releases](https://github.com/eggletric/shotstocker/releases/latest).
+<p align="center">
+  <a href="../../releases/latest"><strong>Download latest</strong></a> ·
+  <a href="README_ja.md">日本語</a>
+</p>
 
-最新版は [Releases](https://github.com/eggletric/shotstocker/releases/latest) からダウンロードできます。
+---
 
-## Requirements / 動作環境
+## What is ShotStocker?
 
-- macOS 13 or later / macOS 13 以降
-- Apple silicon
+ShotStocker is a small menu bar app for macOS. It saves the area, position and mode of the built-in screenshot tool (⌘⇧5) as presets, and brings them back with one click.
 
-This repository only hosts the released builds. / このリポジトリはビルド済みアプリの配布専用です。
+- **Save what you just set**: take one shot with ⌘⇧5, then save its area, position and mode (capture or recording) as a preset
+- **One click to bring it back**: pick a preset and the built-in Screenshot tool opens with exactly that area selected
+- **See the area before you shoot**: point at a preset and its area is previewed on screen, across all your displays
+- **Made for the keyboard**: global shortcut, J/K or arrow keys, Return or 1–9
+- **Languages**: English, 日本語, 简体中文, Deutsch, Français, 한국어, Español
+
+ShotStocker only changes the settings of the built-in Screenshot tool. It never captures, stores or uploads your screen.
+
+## Install
+
+1. Open the [latest release](../../releases/latest).
+2. Download `ShotStocker-*.zip` and unzip it.
+3. Move `ShotStocker.app` to your Applications folder and open it. The icon appears in the menu bar.
+
+Requires macOS 13 or later and a Mac with Apple silicon. The app is signed and notarized by Apple.
+
+Updates are checked automatically and only installed when you choose.
+
+## Pricing
+
+- **Free**: up to 2 presets. No account, no time limit.
+- **License**: unlimited presets. One-time purchase ($4 / ¥500), and one key works on up to 2 Macs. You can buy a license from inside the app.
+
+## This repository
+
+This is the **release distribution** repository for ShotStocker. It hosts:
+
+- **Release builds** — see the [Releases](../../releases) page.
+- **The auto-update feed** the app checks.
+
+ShotStocker itself is a **closed-source commercial application** — the source code is not published here.
+
+### About the "Source code (zip/tar.gz)" links on release pages
+
+GitHub automatically attaches "Source code" archives to every release. Those archives contain **only this repository's contents** (essentially this README) — **not** the ShotStocker application source. To install ShotStocker, download `ShotStocker-*.zip` attached to each release.
+
+## Support &amp; feedback
+
+Bug reports, feature requests and licensing questions: **support@eggletric.com**
+
+## Links
+
+- **Made by Eggletric**: <https://eggletric.com/>
