@@ -39,8 +39,8 @@ ShotStocker は純正スクリーンショットの設定を書き換えるだ�
 ## インストール
 
 1. [最新のリリース](../../releases/latest)を開きます。
-2. `ShotStocker-*.zip` をダウンロードして展開します。
-3. `ShotStocker.app` を「アプリケーション」フォルダに移して開きます。メニューバーにアイコンが表示されます。
+2. `ShotStocker.dmg` をダウンロードして開きます。
+3. 開いたウィンドウで `ShotStocker.app` を Applications フォルダにドラッグし、アプリケーションフォルダから開きます。メニューバーにアイコンが表示されます。
 
 macOS 13 以降、Apple silicon 搭載の Mac が必要です。アプリは Apple の署名と公証を受けています。
 

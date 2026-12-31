@@ -39,8 +39,8 @@ ShotStocker only changes the settings of the built-in Screenshot tool. It never 
 ## Install
 
 1. Open the [latest release](../../releases/latest).
-2. Download `ShotStocker-*.zip` and unzip it.
-3. Move `ShotStocker.app` to your Applications folder and open it. The icon appears in the menu bar.
+2. Download `ShotStocker.dmg` and open it.
+3. Drag `ShotStocker.app` onto the Applications folder in the window that appears, then open it from Applications. The icon appears in the menu bar.
 
 Requires macOS 13 or later and a Mac with Apple silicon. The app is signed and notarized by Apple.
 
